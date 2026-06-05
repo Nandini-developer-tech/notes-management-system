@@ -1,0 +1,29 @@
+<h1>Add Note</h1>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <input
+        type="text"
+        name="title"
+        placeholder="Title"
+        required
+    >
+
+    <br><br>
+
+    <textarea
+        name="content"
+        placeholder="Write note"
+        rows="5"
+        cols="30"
+    ></textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Save
+    </button>
+
+</form>
